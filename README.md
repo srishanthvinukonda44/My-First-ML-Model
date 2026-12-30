@@ -1,18 +1,61 @@
-# Student Placement Predictor
+<div align="center">
 
-A Streamlit website that predicts whether a student will be placed, using a Decision Tree from scikit-learn.
+# 🎓 Student Placement Predictor
 
-Inputs: CGPA, skills, projects, internships, certifications and DSA score.
+**Enter a student's details and see whether the model predicts a placement.**
 
-## Run it
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-Decision%20Tree-F7931E?logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 
-    pip install -r requirements.txt
-    streamlit run app.py
+</div>
 
-## Files
+---
 
-- `app.py`: the website
-- `students.csv`: 30 sample records
-- `First_ML.ipynb`: the original Colab notebook
+## ✨ About
 
-The dataset is very small, so this is for learning only.
+My first machine learning project. I built the model in Google Colab and turned it into a website with Streamlit.
+Website:https://my-first-ml-model-unsstbfqzyvhaqnahucbtt.streamlit.app/
+
+## 📝 Inputs
+
+| Input | Meaning |
+|---|---|
+| 📊 CGPA | Academic score out of 10 |
+| 🛠️ Skills | Skill rating |
+| 💻 Projects | Number of projects |
+| 🏢 Internships | Number of internships |
+| 📜 Certifications | Number of certificates |
+| 🧩 DSA Score | Score out of 100 |
+
+## ⚙️ How it works
+
+`30 sample records` ➜ `24 for training, 6 for testing` ➜ `Decision Tree` ➜ `Placed or Not placed`
+
+## 📈 Result
+
+The model got **5 of 6 test students right (83%)**.
+
+> **Note:** The trained tree uses only **Certifications** to decide. The dataset is very small, so this is a learning project and not for real decisions.
+
+## 🚀 Run it on your computer
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## 📁 Files
+
+| File | What it is |
+|---|---|
+| `app.py` | The website |
+| `students.csv` | Sample data |
+| `First_ML.ipynb` | My Colab notebook |
+| `requirements.txt` | Libraries needed |
+
+## 🔮 Next steps
+
+- [ ] Use a larger, real dataset
+- [ ] Compare other models
+- [ ] Show how confident the prediction is
